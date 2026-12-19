@@ -1,0 +1,18 @@
+{
+  "title": "Crossroads",
+  "domain": "Interactive learning game",
+  "repo": "crossroads",
+  "summary": "A text-led historical role-play: face real decisions knowing only what the person knew then, say why you chose, and compare your path with history.",
+  "highlights": [
+    "Six historical figures with branching scenarios that each reach a conclusion",
+    "Claims are labelled documented, debated or speculative",
+    "A validator checks that stories have no dead ends, so new figures are easy to add"
+  ],
+  "stack": [
+    "TypeScript",
+    "Vite",
+    "Vitest",
+    "Playwright"
+  ],
+  "image": "docs/screenshots/home.png"
+}
